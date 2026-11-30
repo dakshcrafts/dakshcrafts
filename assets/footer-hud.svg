@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-labelledby="footTitle footDesc">
+  <title id="footTitle">DAKSHU Developer Footer</title>
+  <desc id="footDesc">Dark red-orange terminal footer displaying status Always Learning and goal Build Something Impactful.</desc>
+
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D0D0F"/>
+      <stop offset="50%" stop-color="#171719"/>
+      <stop offset="100%" stop-color="#0D0D0F"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5722" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#FF8A3D" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FF5722" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', 'Consolas', monospace; }
+    .pulse { animation: fPulse 2.4s ease-in-out infinite; }
+    @keyframes fPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="82" rx="10" fill="url(#fBg)" stroke="url(#fBorder)" stroke-width="1.3"/>
+  <line x1="20" y1="42" x2="1180" y2="42" stroke="#2D2426" stroke-width="0.9"/>
+
+  <circle cx="34" cy="22" r="4" fill="#FF5722" class="pulse"/>
+  <text x="48" y="26" class="mono" font-size="12" font-weight="700" fill="#FF8A3D" letter-spacing="1.2">STATUS: ALWAYS LEARNING</text>
+  <text x="1172" y="26" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FF5722" letter-spacing="1.2">NEXT OBJECTIVE: BUILD SOMETHING IMPACTFUL</text>
+
+  <text x="28" y="66" class="mono" font-size="11" fill="#A0A0A0" letter-spacing="1.1">DAKSH SHARMA (DAKSHU)  ·  B.TECH CSE  ·  DELHI, INDIA</text>
+  <text x="1172" y="66" text-anchor="end" class="mono" font-size="11" fill="#A0A0A0" letter-spacing="1.1">LEARN · BUILD · IMPROVE · REPEAT</text>
+</svg>

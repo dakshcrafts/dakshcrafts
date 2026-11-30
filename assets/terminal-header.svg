@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 40" width="600" height="40" role="img" aria-labelledby="termTitle">
+  <title id="termTitle">DAKSHU Developer Information Terminal Header</title>
+  <style type="text/css"><![CDATA[
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .pulse { animation: blink 2.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none !important; } }
+  ]]></style>
+  <defs>
+    <linearGradient id="tBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF5722"/>
+      <stop offset="60%" stop-color="#FF8A3D"/>
+      <stop offset="100%" stop-color="#FF5722" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="599" height="39" rx="8" fill="#171719" stroke="url(#tBorder)" stroke-width="1"/>
+  <circle cx="18" cy="20" r="4.5" fill="#FF5722"/>
+  <circle cx="33" cy="20" r="4.5" fill="#FF8A3D"/>
+  <circle cx="48" cy="20" r="4.5" fill="#52525B"/>
+  <text x="68" y="24" class="mono" font-size="11.5" font-weight="600" fill="#F5F5F5">dakshcrafts@dev <tspan fill="#A0A0A0">~/system-profile</tspan></text>
+  <circle cx="526" cy="20" r="3.5" fill="#FF5722" class="pulse"/>
+  <text x="536" y="23.5" class="mono" font-size="10.5" font-weight="700" fill="#FF8A3D">ONLINE</text>
+</svg>
