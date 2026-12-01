@@ -3,7 +3,7 @@
 <table>
   <tr>
     <td width="320" align="center" valign="middle">
-      <img src="assets/animated-id-card.svg" alt="DAKSHU — Animated Developer ID Card" width="300"/>
+      <img src="assets/animated-id-card.gif" alt="DAKSHU — Animated Developer ID Card" width="300"/>
       <br/>
       <sub><a href="assets/developer-id-card.png">Static Fallback (PNG)</a></sub>
     </td>
@@ -51,6 +51,25 @@
 </table>
 
 </div>
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="" width="100%"/>
+</div>
+
+## About Me
+
+- **Name:** Daksh Sharma (`DAKSHU`) — B.Tech Computer Science &amp; Engineering student at **R.D. Engineering College**, Delhi, India.
+- **Core Languages:** Building practical software with **Python** and **C programming**.
+- **Focus Areas:** Working on desktop applications, **image processing**, automation utilities, and database-backed tools (`MySQL` &amp; `SQLite`).
+- **Currently Exploring:** Data Structures &amp; Algorithms, **Artificial Intelligence**, **Machine Learning**, **Cybersecurity**, and computational problem solving.
+- **Motto:** *Learn, Build, Improve, Repeat.*
+
+### Current Mission
+
+- Learning and experimenting with new programming tools and software concepts.
+- Developing practical software projects with clean structure and real-world utility.
+- Exploring AI/ML fundamentals and pixel/matrix-level image processing.
+- Improving problem-solving speed and core programming skills in **C** and **Python**.
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%"/>
@@ -285,11 +304,7 @@ Automated daily GitHub contribution snake generated via GitHub Actions ([`.githu
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake.svg"/>
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake-dark.svg" width="100%"/>
-</picture>
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake-dark.svg" width="100%"/>
 
 <br/><br/>
 
@@ -305,28 +320,28 @@ Automated daily GitHub contribution snake generated via GitHub Actions ([`.githu
 
 ## Coding Statistics
 
+Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/workflows/update-stats.yml)) using GitHub's official REST and GraphQL APIs.
+
 <div align="center">
 
 <table>
   <tr>
-    <td align="center" width="54%">
-      <img src="https://github-readme-stats.vercel.app/api?username=dakshcrafts&show_icons=true&bg_color=0D0D0F&title_color=FF5722&icon_color=FF8A3D&text_color=F5F5F5&border_color=FF5722&include_all_commits=true" height="170" alt="Dakshu's GitHub Statistics"/>
+    <td align="center" width="50%">
+      <img src="assets/stats/github-overview.svg" alt="Dakshu's GitHub Overview Statistics" width="100%"/>
     </td>
-    <td align="center" width="46%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dakshcrafts&layout=compact&langs_count=8&bg_color=0D0D0F&title_color=FF5722&text_color=F5F5F5&border_color=FF5722" height="170" alt="Most-Used Programming Languages"/>
+    <td align="center" width="50%">
+      <img src="assets/stats/top-languages.svg" alt="Most Used Programming Languages" width="100%"/>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<img src="https://github-readme-streak-stats-eight.vercel.app?user=dakshcrafts&background=0D0D0F&border=FF5722&stroke=2D2426&ring=FF5722&fire=FF8A3D&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=FF8A3D&sideLabels=A0A0A0&dates=A0A0A0" height="170" alt="Dakshu's GitHub Streak Statistics"/>
+<img src="assets/stats/contribution-activity.svg" alt="Dakshu's 52-Week Contribution Activity" width="100%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph-nine-blond.vercel.app/graph?username=dakshcrafts&bg_color=0D0D0F&color=A0A0A0&line=FF5722&point=FF8A3D&area_color=FF5722&area=true&title_color=FF8A3D&custom_title=GitHub%20Contribution%20Graph" width="100%" alt="Dakshu's GitHub Contribution Graph"/>
-
-<sub><strong>WakaTime Activity:</strong> <code>Not Configured</code> — connect a WakaTime API key and workflow when ready to display verified editor hours.</sub>
+<img src="assets/stats/repository-highlights.svg" alt="Dakshu's Top Repository Highlights" width="100%"/>
 
 </div>
 
