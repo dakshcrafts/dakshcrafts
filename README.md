@@ -2,67 +2,50 @@
 
 <table>
   <tr>
-    <td width="38%" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="assets/developer-id-card.png"/>
-        <img src="assets/animated-id-card.svg" alt="DAKSHU — Animated Developer ID Card" width="100%"/>
-      </picture>
+    <td width="320" align="center" valign="middle">
+      <img src="assets/animated-id-card.svg" alt="DAKSHU — Animated Developer ID Card" width="300"/>
+      <br/>
+      <sub><a href="assets/developer-id-card.png">Static Fallback (PNG)</a></sub>
     </td>
-    <td width="62%" valign="top">
+    <td valign="top" align="left">
       <img src="assets/terminal-header.svg" alt="dakshcrafts@dev ~/system-profile" width="100%"/>
-      <br/><br/>
-      <table width="100%">
-        <tr>
-          <td width="32%" valign="top"><code><strong>SYSTEM.INFO</strong></code></td>
-          <td width="68%" valign="top">
-            <code>Name&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code> : <strong>Daksh Sharma</strong><br/>
-            <code>Alias&nbsp;&nbsp;&nbsp;&nbsp;</code> : <strong>DAKSHU</strong><br/>
-            <code>Role&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code> : B.Tech CSE Student | Developer<br/>
-            <code>Education</code> : R.D. Engineering College<br/>
-            <code>Location&nbsp;</code> : Delhi, India
-          </td>
-        </tr>
-        <tr>
-          <td width="32%" valign="top"><code><strong>CORE.TECH</strong></code></td>
-          <td width="68%" valign="top">
-            <code>Python</code> · <code>C</code> · <code>MySQL</code> · <code>SQLite</code> · <code>NumPy</code> · <code>Matplotlib</code>
-          </td>
-        </tr>
-        <tr>
-          <td width="32%" valign="top"><code><strong>FOCUS.AREAS</strong></code></td>
-          <td width="68%" valign="top">
-            Software Development · Desktop Applications · Image Processing · Automation · Database-backed Applications
-          </td>
-        </tr>
-        <tr>
-          <td width="32%" valign="top"><code><strong>CURRENTLY.EXPLORING</strong></code></td>
-          <td width="68%" valign="top">
-            Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Cybersecurity · Computational Problem Solving
-          </td>
-        </tr>
-        <tr>
-          <td width="32%" valign="top"><code><strong>CURRENT.PROJECTS</strong></code></td>
-          <td width="68%" valign="top">
-            <a href="https://github.com/dakshcrafts/FinRecon-AI"><strong>FinRecon AI</strong></a> ·
-            <a href="https://github.com/dakshcrafts/image-processing-toolkit"><strong>Image Processing Toolkit</strong></a> ·
-            <a href="https://github.com/dakshcrafts/medicine-reminder-python"><strong>Medicine Reminder</strong></a> ·
-            <a href="https://github.com/dakshcrafts/encryption-decryption-python"><strong>Encryption &amp; Decryption System</strong></a>
-          </td>
-        </tr>
-        <tr>
-          <td width="32%" valign="top"><code><strong>CONNECT</strong></code></td>
-          <td width="68%" valign="top">
-            <a href="https://github.com/dakshcrafts">GitHub</a> ·
-            <a href="https://linkedin.com/in/daksh-sharma-86184a405">LinkedIn</a> ·
-            <a href="mailto:dakshsharma@gmail.com">Email</a> ·
-            <a href="https://dakshu-portfolio.vercel.app">Portfolio</a> ·
-            <a href="https://leetcode.com/u/fCC352iNqb/">LeetCode</a> ·
-            <a href="https://www.geeksforgeeks.org/user/dakshupy/">GeeksforGeeks</a> ·
-            <a href="https://x.com/DakshSharma52">X</a> ·
-            <a href="https://www.instagram.com/dakshu.py">Instagram</a>
-          </td>
-        </tr>
-      </table>
+      <p>
+        <code><strong>SYSTEM.INFO</strong></code><br/>
+        <strong>Name:</strong> Daksh Sharma &nbsp;·&nbsp; <strong>Alias:</strong> <code>DAKSHU</code><br/>
+        <strong>Role:</strong> B.Tech CSE Student | Developer<br/>
+        <strong>Education:</strong> R.D. Engineering College<br/>
+        <strong>Location:</strong> Delhi, India
+      </p>
+      <p>
+        <code><strong>CORE.TECH</strong></code><br/>
+        <code>Python</code> · <code>C</code> · <code>MySQL</code> · <code>SQLite</code> · <code>NumPy</code> · <code>Matplotlib</code>
+      </p>
+      <p>
+        <code><strong>FOCUS.AREAS</strong></code><br/>
+        Software Development · Desktop Applications · Image Processing · Automation · Database-backed Applications
+      </p>
+      <p>
+        <code><strong>CURRENTLY.EXPLORING</strong></code><br/>
+        Data Structures &amp; Algorithms · Artificial Intelligence · Machine Learning · Cybersecurity · Computational Problem Solving
+      </p>
+      <p>
+        <code><strong>CURRENT.PROJECTS</strong></code><br/>
+        <a href="https://github.com/dakshcrafts/FinRecon-AI"><strong>FinRecon AI</strong></a> ·
+        <a href="https://github.com/dakshcrafts/image-processing-toolkit"><strong>Image Processing Toolkit</strong></a> ·
+        <a href="https://github.com/dakshcrafts/medicine-reminder-python"><strong>Medicine Reminder</strong></a> ·
+        <a href="https://github.com/dakshcrafts/encryption-decryption-python"><strong>Encryption &amp; Decryption System</strong></a>
+      </p>
+      <p>
+        <code><strong>CONNECT</strong></code><br/>
+        <a href="https://github.com/dakshcrafts">GitHub</a> ·
+        <a href="https://linkedin.com/in/daksh-sharma-86184a405">LinkedIn</a> ·
+        <a href="mailto:dakshsharma@gmail.com">Email</a> ·
+        <a href="https://dakshu-portfolio.vercel.app">Portfolio</a> ·
+        <a href="https://leetcode.com/u/fCC352iNqb/">LeetCode</a> ·
+        <a href="https://www.geeksforgeeks.org/user/dakshupy/">GeeksforGeeks</a> ·
+        <a href="https://x.com/DakshSharma52">X</a> ·
+        <a href="https://www.instagram.com/dakshu.py">Instagram</a>
+      </p>
     </td>
   </tr>
 </table>
