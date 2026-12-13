@@ -281,7 +281,7 @@ Alongside software development, I am actively learning **Artificial Intelligence
   <a href="assets/certificates/syntaxis-2026-coding-contest.jpg"><img src="assets/certificates/cards/syntaxis-2026-coding-contest.svg" width="268" alt="Coding Contest — Certificate of Achievement — R.D. Engineering College — 29 Oct 2026"/></a><br/>
   <a href="assets/certificates/syntaxis-2026-ai-trends-workshop.jpg"><img src="assets/certificates/cards/syntaxis-2026-ai-trends-workshop.svg" width="268" alt="Career Guidance on Trends with AI — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
   <a href="assets/certificates/syntaxis-2026-rhesis-discourse.jpg"><img src="assets/certificates/cards/syntaxis-2026-rhesis-discourse.svg" width="268" alt="RHESIS: Crack Top Product-Based Companies — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
-  <a href="assets/certificates/syntaxis-2026-pantheon-games.jpg"><img src="assets/certificates/cards/syntaxis-2026-pantheon-games.svg" width="268" alt="Pantheon Games — Team NOX eSports — R.D. Engineering College — 2026"/></a>
+  <a href="assets/certificates/syntaxis-2026-pantheon-games.jpg"><img src="assets/certificates/cards/syntaxis-2026-pantheon-games.svg" width="268" alt="Pantheon Games — Team NOX eSports — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
 </p>
 
 <sub><a href="assets/certificates/HOW_TO_ADD_CERTIFICATES.md"><strong>Add / Manage Certificates</strong></a> &nbsp;&middot;&nbsp; <a href="https://dakshcrafts.github.io/dakshcrafts/certificates.html"><strong>Open Horizontal 3D Gallery &#8599;</strong></a></sub>
