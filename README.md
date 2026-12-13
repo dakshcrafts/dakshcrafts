@@ -346,7 +346,7 @@ Alongside software development, I am actively learning **Artificial Intelligence
   <tr>
     <td align="center" width="322">
       <a href="assets/certificates/sih-2026-internal-round.jpg">
-        <img src="assets/certificates/cards/sih-2026-internal-round.svg" width="310" alt="Smart India Hackathon 2026 — Internal Round — R.D. Engineering College · Team Innovation&apos;sLife — 11–12 Sep 2026"/>
+        <img src="assets/certificates/cards/sih-2026-internal-round.svg" width="310" alt="Smart India Hackathon 2026 — Internal Round — R.D. Engineering College · Team Innovation&#x27;sLife — 11–12 Sep 2026"/>
       </a>
     </td>
     <td align="center" width="322">
