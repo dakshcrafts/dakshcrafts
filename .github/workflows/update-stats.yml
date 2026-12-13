@@ -14,6 +14,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: main-bot-commit
+  cancel-in-progress: false
+
 jobs:
   generate-stats:
     runs-on: ubuntu-latest
@@ -44,5 +48,6 @@ jobs:
             echo "No stats changes to commit."
           else
             git commit -m "chore: update generated GitHub stats SVGs"
+            git pull --rebase origin main
             git push
           fi

@@ -13,6 +13,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: main-bot-commit
+  cancel-in-progress: false
+
 jobs:
   build-certificates:
     runs-on: ubuntu-latest
@@ -42,5 +46,6 @@ jobs:
             echo "No certificate gallery changes to commit."
           else
             git commit -m "chore: update 3D certificate gallery cards"
+            git pull --rebase origin main
             git push
           fi
