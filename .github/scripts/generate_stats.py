@@ -343,6 +343,105 @@ def render_languages_svg(lang_bytes: dict[str, int]) -> str:
 </svg>"""
 
 
+def render_contribution_graph_svg(contrib: dict[str, Any]) -> str:
+    cal = contrib.get("contributionCalendar")
+    if not cal or not cal.get("weeks"):
+        raise ValueError("Contribution calendar unavailable")
+
+    all_days = [d for w in cal["weeks"] for d in w.get("contributionDays", []) if d.get("date")]
+    all_days.sort(key=lambda d: d["date"])
+    recent = all_days[-30:]
+    if not recent:
+        raise ValueError("No recent contribution days")
+
+    counts = [int(d.get("contributionCount", 0)) for d in recent]
+    dates = [str(d.get("date", "")) for d in recent]
+    max_val = max(max(counts), 4)
+    total_30d = sum(counts)
+    peak_val = max(counts)
+
+    chart_x0 = 56.0
+    chart_x1 = 886.0
+    chart_y0 = 64.0
+    chart_y1 = 178.0
+    chart_w = chart_x1 - chart_x0
+    chart_h = chart_y1 - chart_y0
+
+    n = len(recent)
+    pts: list[tuple[float, float, int, str]] = []
+    for i, (c, dt_str) in enumerate(zip(counts, dates)):
+        x = chart_x0 + (i / max(n - 1, 1)) * chart_w
+        y = chart_y1 - (c / max_val) * chart_h
+        pts.append((x, y, c, dt_str))
+
+    line_d = " ".join(
+        f"{'M' if i == 0 else 'L'} {x:.1f} {y:.1f}" for i, (x, y, _, _) in enumerate(pts)
+    )
+    area_d = f"{line_d} L {pts[-1][0]:.1f} {chart_y1:.1f} L {pts[0][0]:.1f} {chart_y1:.1f} Z"
+
+    grid_lines = []
+    for step_idx in range(5):
+        frac = step_idx / 4.0
+        gy = chart_y1 - frac * chart_h
+        gval = int(round(frac * max_val))
+        grid_lines.append(
+            f'<line x1="{chart_x0:.1f}" y1="{gy:.1f}" x2="{chart_x1:.1f}" y2="{gy:.1f}" stroke="{BORDER}" stroke-width="1" stroke-dasharray="3 4"/>'
+            f'<text x="{chart_x0 - 10:.1f}" y="{gy + 3.5:.1f}" text-anchor="end" class="mono" font-size="9.5" fill="{MUTED}">{gval}</text>'
+        )
+
+    x_labels = []
+    for i in range(0, n, 5):
+        x, _, _, dt_str = pts[i]
+        short_dt = dt_str[5:]
+        x_labels.append(
+            f'<text x="{x:.1f}" y="{chart_y1 + 18:.1f}" text-anchor="middle" class="mono" font-size="9.5" fill="{MUTED}">{html.escape(short_dt)}</text>'
+        )
+    if (n - 1) % 5 != 0:
+        x, _, _, dt_str = pts[-1]
+        x_labels.append(
+            f'<text x="{x:.1f}" y="{chart_y1 + 18:.1f}" text-anchor="middle" class="mono" font-size="9.5" fill="{MUTED}">{html.escape(dt_str[5:])}</text>'
+        )
+
+    dots = []
+    for x, y, c, _ in pts:
+        r = "3.4" if c > 0 else "2.1"
+        fill = TEXT if c == peak_val and peak_val > 0 else (SECONDARY if c > 0 else "#2E2E35")
+        dots.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="{CARD}" stroke-width="1.2"/>')
+
+    summary = f"Last 30 Days: {total_30d} contributions  ·  Peak Day: {peak_val}"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 222" width="920" height="222" role="img" aria-label="Contribution Activity Graph for {html.escape(USERNAME)}">
+  <defs>
+    <linearGradient id="cgBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{PRIMARY}"/>
+      <stop offset="100%" stop-color="{SECONDARY}"/>
+    </linearGradient>
+    <linearGradient id="cgArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="{PRIMARY}" stop-opacity="0.38"/>
+      <stop offset="75%" stop-color="{SECONDARY}" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="{BG}" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="cgLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{PRIMARY}"/>
+      <stop offset="100%" stop-color="{SECONDARY}"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono {{ font-family: 'JetBrains Mono', Consolas, monospace; }}
+    .sans {{ font-family: 'Segoe UI', Inter, Arial, sans-serif; }}
+  </style>
+  <rect x="1" y="1" width="918" height="220" rx="12" fill="{CARD}" stroke="url(#cgBorder)" stroke-width="1.4"/>
+  <circle cx="24" cy="26" r="4" fill="{SECONDARY}"/>
+  <text x="36" y="30" class="sans" font-size="14" font-weight="700" fill="{TEXT}">Contribution Graph</text>
+  <text x="896" y="30" text-anchor="end" class="mono" font-size="11" font-weight="600" fill="{SECONDARY}">{html.escape(summary)}</text>
+  <line x1="22" y1="46" x2="898" y2="46" stroke="{BORDER}" stroke-width="1"/>
+  {"".join(grid_lines)}
+  <path d="{area_d}" fill="url(#cgArea)"/>
+  <path d="{line_d}" fill="none" stroke="url(#cgLine)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  {"".join(dots)}
+  {"".join(x_labels)}
+</svg>"""
+
+
 def render_contributions_svg(contrib: dict[str, Any]) -> str:
     cal = contrib.get("contributionCalendar")
     if not cal or not cal.get("weeks"):
@@ -494,6 +593,11 @@ def main() -> int:
             print("Updated contribution-activity.svg")
         except Exception as exc:
             print(f"Skipped contribution-activity.svg: {exc}", file=sys.stderr)
+        try:
+            safe_write_svg(OUT_DIR / "contribution-graph.svg", render_contribution_graph_svg(contrib))
+            print("Updated contribution-graph.svg")
+        except Exception as exc:
+            print(f"Skipped contribution-graph.svg: {exc}", file=sys.stderr)
     else:
         print("Note: GraphQL contribution calendar unavailable; preserved existing contribution-activity.svg.")
 

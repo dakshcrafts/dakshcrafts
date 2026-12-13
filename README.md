@@ -39,7 +39,7 @@
         <code><strong>CONNECT</strong></code><br/>
         <a href="https://github.com/dakshcrafts">GitHub</a> ·
         <a href="https://linkedin.com/in/daksh-sharma-86184a405">LinkedIn</a> ·
-        <a href="mailto:dakshsharma@gmail.com">Email</a> ·
+        <a href="mailto:dakshsharma5280@gmail.com">Email</a> ·
         <a href="https://dakshu-portfolio.vercel.app">Portfolio</a> ·
         <a href="https://leetcode.com/u/fCC352iNqb/">LeetCode</a> ·
         <a href="https://www.geeksforgeeks.org/user/dakshupy/">GeeksforGeeks</a> ·
@@ -58,18 +58,16 @@
 
 ## About Me
 
-- **Name:** Daksh Sharma (`DAKSHU`) — B.Tech Computer Science &amp; Engineering student at **R.D. Engineering College**, Delhi, India.
-- **Core Languages:** Building practical software with **Python** and **C programming**.
-- **Focus Areas:** Working on desktop applications, **image processing**, automation utilities, and database-backed tools (`MySQL` &amp; `SQLite`).
-- **Currently Exploring:** Data Structures &amp; Algorithms, **Artificial Intelligence**, **Machine Learning**, **Cybersecurity**, and computational problem solving.
-- **Motto:** *Learn, Build, Improve, Repeat.*
+I'm **Daksh Sharma (`DAKSHU`)**, a B.Tech Computer Science &amp; Engineering student at **R.D. Engineering College**, Delhi, India. I focus on building practical software with **Python** and **C**, ranging from desktop utilities and pixel-level image processing tools to database-backed applications and hackathon prototypes.
 
-### Current Mission
+Alongside software development, I am actively learning **Artificial Intelligence**, **Machine Learning**, and **Data Science** through hands-on project work, college hackathons (`ARCHITHON 2026`, `Smart India Hackathon 2026`, `Syntaxis 2026`), and cloud labs across **Google Cloud** and the **AWS Builder Community**.
 
-- Learning and experimenting with new programming tools and software concepts.
-- Developing practical software projects with clean structure and real-world utility.
-- Exploring AI/ML fundamentals and pixel/matrix-level image processing.
-- Improving problem-solving speed and core programming skills in **C** and **Python**.
+### Current Focus
+
+- Developing practical desktop and data-driven software in **Python** and **C**
+- Exploring **AI**, **Machine Learning**, and **Data Science** workflows (`NumPy`, `Pandas`, `Matplotlib`)
+- Building clean data interfaces backed by **SQLite** and **MySQL**
+- Participating in engineering hackathons, problem solving, and cloud skill labs
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%"/>
@@ -172,82 +170,217 @@
   <img src="assets/section-divider.svg" alt="" width="100%"/>
 </div>
 
-## Tech Stack
+## Technical Skills
+
+<h3 align="center">Programming Languages</h3>
 
 <div align="center">
 
 <table>
   <tr>
-    <th align="left" width="26%">CATEGORY</th>
-    <th align="left" width="52%">TECHNOLOGIES</th>
-    <th align="center" width="22%">STATUS</th>
-  </tr>
-  <tr>
-    <td><strong>Programming Languages</strong></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="32" alt="C" title="C Programming"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="32" alt="Python" title="Python"/>
-      <br/>
-      <sub><strong>C</strong> (Core Programming) · <strong>Python</strong> (Primary)</sub>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C Programming"/>
+      <br/><sub><strong>C</strong></sub>
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/STATUS-ACTIVE-0D0D0F?style=flat-square&labelColor=171719&color=FF5722" alt="Active"/>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>
+      <br/><sub><strong>Python</strong></sub>
     </td>
-  </tr>
-  <tr>
-    <td><strong>Python &amp; Data Ecosystem</strong></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="32" alt="NumPy" title="NumPy"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="32" alt="Matplotlib" title="Matplotlib"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="32" alt="Pandas" title="Pandas"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="32" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" height="32" alt="SQLite" title="SQLite"/>
-      <br/>
-      <sub><strong>NumPy · Matplotlib · Pandas · MySQL · SQLite</strong></sub>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5"/>
+      <br/><sub><strong>HTML5</strong></sub>
     </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/STATUS-ACTIVE-0D0D0F?style=flat-square&labelColor=171719&color=FF8A3D" alt="Active"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Web Technologies</strong></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="32" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="32" alt="CSS3" title="CSS3"/>
-      <br/>
-      <sub><strong>HTML5 · CSS3</strong></sub>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/STATUS-ACTIVE-0D0D0F?style=flat-square&labelColor=171719&color=FF5722" alt="Active"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Development Tools</strong></td>
-    <td>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="32" alt="Git" title="Git"/>&nbsp;&nbsp;
-      <img src="https://cdn.simpleicons.org/github/F5F5F5" height="32" alt="GitHub" title="GitHub"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="32" alt="Visual Studio Code" title="Visual Studio Code"/>&nbsp;&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="32" alt="Jupyter Notebook" title="Jupyter Notebook"/>
-      <br/>
-      <sub><strong>Git · GitHub · VS Code · Jupyter Notebook</strong></sub>
-    </td>
-    <td align="center">
-      <img src="https://img.shields.io/badge/STATUS-WORKFLOW-0D0D0F?style=flat-square&labelColor=171719&color=FF8A3D" alt="Workflow"/>
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Additional Areas</strong></td>
-    <td colspan="2">
-      <img src="https://img.shields.io/badge/Image_Processing-Active-0D0D0F?style=flat-square&labelColor=171719&color=FF5722" alt="Image Processing"/>&nbsp;
-      <img src="https://img.shields.io/badge/IoT-SIH_2026_Rover-0D0D0F?style=flat-square&labelColor=171719&color=FF5722" alt="IoT"/>&nbsp;
-      <img src="https://img.shields.io/badge/Cybersecurity-Exploring-0D0D0F?style=flat-square&labelColor=171719&color=FF8A3D" alt="Cybersecurity"/>&nbsp;
-      <img src="https://img.shields.io/badge/Data_Science-Exploring-0D0D0F?style=flat-square&labelColor=171719&color=FF8A3D" alt="Data Science"/>&nbsp;
-      <img src="https://img.shields.io/badge/Competitive_Programming-Active-0D0D0F?style=flat-square&labelColor=171719&color=FF5722" alt="Competitive Programming"/>
+    <td align="center" width="25%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3"/>
+      <br/><sub><strong>CSS3</strong></sub>
     </td>
   </tr>
 </table>
 
 </div>
+
+<h3 align="center">Data Science</h3>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/>
+      <br/><sub><strong>NumPy</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" title="Pandas"/>
+      <br/><sub><strong>Pandas</strong></sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" title="Matplotlib"/>
+      <br/><sub><strong>Matplotlib</strong></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<h3 align="center">Libraries and Frameworks</h3>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="assets/icons/tkinter.svg" width="32" height="32" alt="Tkinter" title="Tkinter (Python GUI)"/>
+      <br/><sub><strong>Tkinter</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL"/>
+      <br/><sub><strong>MySQL</strong></sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/>
+      <br/><sub><strong>SQLite</strong></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<h3 align="center">Development Tools</h3>
+
+<div align="center">
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"/>
+      <br/><sub><strong>Git</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.simpleicons.org/github/F5F5F5" width="32" height="32" alt="GitHub" title="GitHub"/>
+      <br/><sub><strong>GitHub</strong></sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="Visual Studio Code" title="Visual Studio Code"/>
+      <br/><sub><strong>VS Code</strong></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter Notebook" title="Jupyter Notebook"/>
+      <br/><sub><strong>Jupyter Notebook</strong></sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="32" height="32" alt="Google Cloud" title="Google Cloud"/>
+      <br/><sub><strong>Google Cloud</strong></sub>
+    </td>
+    <td align="center" width="34%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="32" height="32" alt="Arduino" title="Arduino"/>
+      <br/><sub><strong>Arduino</strong></sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="" width="100%"/>
+</div>
+
+## Achievements & Hackathons
+
+<div align="center">
+
+<table>
+  <tr>
+    <th align="center" width="12%">TIMELINE</th>
+    <th align="left" width="30%">EVENT / PROGRAMME</th>
+    <th align="left" width="42%">VERIFIED PARTICIPATION &amp; WORK</th>
+    <th align="center" width="16%">LINK</th>
+  </tr>
+  <tr>
+    <td align="center"><code>2026</code></td>
+    <td><strong>ARCHITHON 2026 — Team Griphers</strong><br/><sub>Syntaxis 2026 · R.D. Engineering College</sub></td>
+    <td>Participated in ARCHITHON and served as Team Leader for <strong>FinRecon AI</strong> (<code>PS02</code> — Invoice &amp; Payment Reconciliation).</td>
+    <td align="center"><a href="https://github.com/dakshcrafts/FinRecon-AI"><code>FinRecon-AI</code></a><br/><a href="assets/certificates/archithon-syntaxis-2026.jpg"><sub>Certificate</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center"><code>Sep 2026</code></td>
+    <td><strong>SIH 2026 — Cave Rover</strong><br/><sub>Smart India Hackathon 2026 · Team Innovation'sLife</sub></td>
+    <td>Participated in the <strong>SIH 2026 Internal Round</strong> (11–12 Sep 2026) and developed the Arduino Uno <strong>Cave Rover</strong> (<code>SIH26039</code>) hardware repository.</td>
+    <td align="center"><a href="https://github.com/dakshcrafts/cave-rover-SIH2026"><code>cave-rover</code></a><br/><a href="assets/certificates/sih-2026-internal-round.jpg"><sub>Certificate</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center"><code>Oct 2026</code></td>
+    <td><strong>Syntaxis Hackathon &amp; Events</strong><br/><sub>Syntaxis 2026 · R.D. Engineering College</sub></td>
+    <td>Completed technical tracks across the <strong>Coding Contest</strong> (29 Oct 2026), <strong>Trends with AI Workshop</strong>, <strong>RHESIS Tech Discourse</strong>, and <strong>Pantheon Games</strong>.</td>
+    <td align="center"><a href="assets/certificates/syntaxis-2026-coding-contest.jpg"><code>Coding Contest</code></a><br/><a href="assets/certificates/syntaxis-2026-ai-trends-workshop.jpg"><sub>AI Workshop</sub></a></td>
+  </tr>
+  <tr>
+    <td align="center"><code>2026</code></td>
+    <td><strong>Google Cloud Arcade</strong><br/><sub>Google Cloud Skills Boost · Silver League</sub></td>
+    <td>Ongoing participant with <strong>4,966 points</strong> and <strong>90 public badges</strong> (<strong>20 Arcade Badges</strong> + <strong>70 Skill Badges</strong>) across GenAI, AI Agents, BigQuery ML, and Cloud Security.</td>
+    <td align="center"><a href="https://www.skills.google/public_profiles/78411933-8e28-4125-ac54-2b99efdd2c50"><code>Public Profile</code></a></td>
+  </tr>
+  <tr>
+    <td align="center"><code>2026</code></td>
+    <td><strong>AWS Builder Community</strong><br/><sub>Amazon Web Services</sub></td>
+    <td>Registered builder community member exploring AWS cloud fundamentals and developer tooling under handle <code>@dakshsharma18</code>.</td>
+    <td align="center"><a href="https://builder.aws.com/community/@dakshsharma18?tab=badges"><code>@dakshsharma18</code></a></td>
+  </tr>
+</table>
+
+</div>
+
+<div align="center">
+  <img src="assets/section-divider.svg" alt="" width="100%"/>
+</div>
+
+## Certifications & Achievements
+
+<!-- CERTIFICATES:START -->
+<sub>Horizontal gallery of <strong>6</strong> uploaded certificates — scroll left to right and click any card to view the full certificate.</sub>
+
+<br/>
+
+<table>
+  <tr>
+    <td align="center" width="322">
+      <a href="assets/certificates/sih-2026-internal-round.jpg">
+        <img src="assets/certificates/cards/sih-2026-internal-round.svg" width="310" alt="Smart India Hackathon 2026 — Internal Round — R.D. Engineering College · Team Innovation&apos;sLife — 11–12 Sep 2026"/>
+      </a>
+    </td>
+    <td align="center" width="322">
+      <a href="assets/certificates/archithon-syntaxis-2026.jpg">
+        <img src="assets/certificates/cards/archithon-syntaxis-2026.svg" width="310" alt="ARCHITHON — Syntaxis 2026 — R.D. Engineering College · Hackathon — 2026"/>
+      </a>
+    </td>
+    <td align="center" width="322">
+      <a href="assets/certificates/syntaxis-2026-coding-contest.jpg">
+        <img src="assets/certificates/cards/syntaxis-2026-coding-contest.svg" width="310" alt="Coding Contest — Certificate of Achievement — Syntaxis 2026 · R.D. Engineering College — 29 Oct 2026"/>
+      </a>
+    </td>
+    <td align="center" width="322">
+      <a href="assets/certificates/syntaxis-2026-ai-trends-workshop.jpg">
+        <img src="assets/certificates/cards/syntaxis-2026-ai-trends-workshop.svg" width="310" alt="Career Guidance on Trends with AI — Syntaxis 2026 · R.D. Engineering College — 2026"/>
+      </a>
+    </td>
+    <td align="center" width="322">
+      <a href="assets/certificates/syntaxis-2026-rhesis-discourse.jpg">
+        <img src="assets/certificates/cards/syntaxis-2026-rhesis-discourse.svg" width="310" alt="RHESIS: Crack Top Product-Based Companies — Syntaxis 2026 · R.D. Engineering College — 2026"/>
+      </a>
+    </td>
+    <td align="center" width="322">
+      <a href="assets/certificates/syntaxis-2026-pantheon-games.jpg">
+        <img src="assets/certificates/cards/syntaxis-2026-pantheon-games.svg" width="310" alt="Pantheon Games — Team NOX eSports — Syntaxis 2026 · R.D. Engineering College — 2026"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+<sub>&#8592; Scroll horizontally to browse all 6 certificates &nbsp;&middot;&nbsp; <a href="assets/certificates/HOW_TO_ADD_CERTIFICATES.md"><strong>Add / Manage Certificates</strong></a></sub>
+</div>
+<!-- CERTIFICATES:END -->
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%"/>
@@ -259,29 +392,19 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <a href="https://leetcode.com/u/fCC352iNqb/">
         <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="34" alt="LeetCode"/>
       </a>
       <br/><strong>LeetCode</strong>
       <br/><sub><a href="https://leetcode.com/u/fCC352iNqb/"><code>@fCC352iNqb</code></a></sub>
     </td>
-    <td align="center" width="25%">
+    <td align="center" width="50%">
       <a href="https://www.geeksforgeeks.org/user/dakshupy/">
         <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" height="34" alt="GeeksforGeeks"/>
       </a>
       <br/><strong>GeeksforGeeks</strong>
       <br/><sub><a href="https://www.geeksforgeeks.org/user/dakshupy/"><code>@dakshupy</code></a></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="34" alt="HackerRank"/>
-      <br/><strong>HackerRank</strong>
-      <br/><sub><code>[PLACEHOLDER: Add URL]</code></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" height="34" alt="Codeforces"/>
-      <br/><strong>Codeforces</strong>
-      <br/><sub><code>[PLACEHOLDER: Add Handle]</code></sub>
     </td>
   </tr>
 </table>
@@ -298,29 +421,9 @@
   <img src="assets/section-divider.svg" alt="" width="100%"/>
 </div>
 
-## Interactive Showcase
-
-Automated daily GitHub contribution snake generated via GitHub Actions ([`.github/workflows/snake.yml`](.github/workflows/snake.yml)), paired with the live interactive portfolio.
-
-<div align="center">
-
-<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake-dark.svg" width="100%"/>
-
-<br/><br/>
-
-<a href="https://dakshu-portfolio.vercel.app">
-  <img src="https://img.shields.io/badge/Launch_Portfolio-dakshu--portfolio.vercel.app-0D0D0F?style=for-the-badge&logo=vercel&logoColor=FF8A3D&labelColor=171719&color=FF5722" alt="Launch Interactive Portfolio"/>
-</a>
-
-</div>
-
-<div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%"/>
-</div>
-
 ## Coding Statistics
 
-Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/workflows/update-stats.yml)) using GitHub's official REST and GraphQL APIs.
+Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/workflows/update-stats.yml) &amp; [`.github/workflows/snake.yml`](.github/workflows/snake.yml)) using GitHub's official REST and GraphQL APIs.
 
 <div align="center">
 
@@ -337,11 +440,29 @@ Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/wor
 
 <br/>
 
+<img src="https://streak-stats.demolab.com/?user=dakshcrafts&theme=dark&background=171719&border=2D2426&stroke=FF5722&ring=FF5722&fire=FF8A3D&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=FF8A3D&sideLabels=A0A0A0&dates=A0A0A0" width="495" alt="Dakshu's GitHub Contribution Streak"/>
+
+<br/><br/>
+
+<img src="assets/stats/contribution-graph.svg" alt="Dakshu's 30-Day Contribution Graph" width="100%"/>
+
+<br/><br/>
+
 <img src="assets/stats/contribution-activity.svg" alt="Dakshu's 52-Week Contribution Activity" width="100%"/>
 
 <br/><br/>
 
 <img src="assets/stats/repository-highlights.svg" alt="Dakshu's Top Repository Highlights" width="100%"/>
+
+<br/><br/>
+
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/dakshcrafts/dakshcrafts/output/github-snake-dark.svg" width="100%"/>
+
+<br/><br/>
+
+<a href="https://dakshu-portfolio.vercel.app">
+  <img src="https://img.shields.io/badge/Launch_Portfolio-dakshu--portfolio.vercel.app-0D0D0F?style=for-the-badge&logo=vercel&logoColor=FF8A3D&labelColor=171719&color=FF5722" alt="Launch Interactive Portfolio"/>
+</a>
 
 </div>
 
@@ -365,18 +486,13 @@ Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/wor
   </tr>
   <tr>
     <td><strong>Public Repository Portfolio</strong></td>
-    <td>11 public repositories spanning Python, C++, HTML/CSS, and JavaScript</td>
+    <td>11 public repositories spanning Python, web interfaces, automation utilities, and Arduino hardware code</td>
     <td align="center"><a href="https://github.com/dakshcrafts?tab=repositories"><code>Repositories</code></a></td>
   </tr>
   <tr>
-    <td><strong>ARCHITHON 2026 — Team Griphers</strong></td>
-    <td>Team Leader for <strong>FinRecon AI</strong> (PS02 — Invoice &amp; Payment Reconciliation)</td>
-    <td align="center"><a href="https://github.com/dakshcrafts/FinRecon-AI"><code>FinRecon-AI</code></a></td>
-  </tr>
-  <tr>
-    <td><strong>SIH 2026 — Cave Rover</strong></td>
-    <td>Embedded rover project repository</td>
-    <td align="center"><a href="https://github.com/dakshcrafts/cave-rover-SIH2026"><code>cave-rover-SIH2026</code></a></td>
+    <td><strong>Automated Profile Engineering</strong></td>
+    <td>GitHub Actions pipelines generating official REST/GraphQL statistics SVG cards, 3D certificate cards, and daily contribution snake</td>
+    <td align="center"><a href=".github/workflows/update-stats.yml"><code>Workflows</code></a></td>
   </tr>
   <tr>
     <td><strong>Open-Source Stats Deployments</strong></td>
@@ -385,44 +501,7 @@ Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/wor
   </tr>
 </table>
 
-<sub><strong>GitHub Achievement Badges:</strong> Native profile badges (such as Pull Shark, Quickdraw, or Starstruck) will appear automatically as qualifying open-source milestones are unlocked.</sub>
-
-</div>
-
-<div align="center">
-  <img src="assets/section-divider.svg" alt="" width="100%"/>
-</div>
-
-## Certifications & Learning Record
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <a href="https://builder.aws.com/community/@dakshsharma18?tab=badges">
-        <img src="https://skillicons.dev/icons?i=aws" height="40" alt="AWS Builder Community"/>
-      </a>
-      <br/><strong>AWS Builder Community Badges</strong>
-      <br/><sub>Issuing Org: Amazon Web Services</sub>
-      <br/><sub><a href="https://builder.aws.com/community/@dakshsharma18?tab=badges">Verify Public Badges</a></sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://www.skills.google/public_profiles/78411933-8e28-4125-ac54-2b99efdd2c50">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" height="40" alt="Google Cloud Skills Boost"/>
-      </a>
-      <br/><strong>Google Cloud Skills Boost</strong>
-      <br/><sub>Issuing Org: Google Cloud</sub>
-      <br/><sub><a href="https://www.skills.google/public_profiles/78411933-8e28-4125-ac54-2b99efdd2c50">Verify Public Profile</a></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://img.shields.io/badge/Certificate_Slot-Pending-171719?style=flat-square&labelColor=0D0D0F&color=FF5722" alt="Certificate Placeholder"/>
-      <br/><strong>Course &amp; Hackathon Certificates</strong>
-      <br/><sub><code>[PLACEHOLDER: Add Certificate Title · Issuer · Year]</code></sub>
-      <br/><sub>Add thumbnails to <code>assets/certificates/</code> and link verification URLs</sub>
-    </td>
-  </tr>
-</table>
+<sub><strong>Native GitHub Badges:</strong> Profile achievement badges (such as Pull Shark, Quickdraw, or Starstruck) unlock automatically as qualifying open-source milestones are completed.</sub>
 
 </div>
 
@@ -436,47 +515,66 @@ Automated via GitHub Actions ([`.github/workflows/update-stats.yml`](.github/wor
 
 <table>
   <tr>
-    <td align="center" width="16%">
-      <a href="https://linkedin.com/in/daksh-sharma-86184a405">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="32" alt="LinkedIn"/>
-        <br/><sub><strong>LinkedIn</strong></sub>
-      </a>
-    </td>
-    <td align="center" width="16%">
+    <td align="center" width="25%">
       <a href="https://github.com/dakshcrafts">
-        <img src="https://cdn.simpleicons.org/github/F5F5F5" height="32" alt="GitHub"/>
-        <br/><sub><strong>GitHub</strong></sub>
+        <img src="https://cdn.simpleicons.org/github/F5F5F5" height="28" alt="GitHub"/>
+        <br/><strong>GitHub</strong>
+        <br/><sub><code>@dakshcrafts</code></sub>
       </a>
     </td>
-    <td align="center" width="16%">
-      <a href="mailto:dakshsharma@gmail.com">
-        <img src="https://cdn.simpleicons.org/gmail/EA4335" height="32" alt="Gmail"/>
-        <br/><sub><strong>Gmail</strong></sub>
+    <td align="center" width="25%">
+      <a href="https://linkedin.com/in/daksh-sharma-86184a405">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="28" alt="LinkedIn"/>
+        <br/><strong>LinkedIn</strong>
+        <br/><sub><code>daksh-sharma</code></sub>
       </a>
     </td>
-    <td align="center" width="16%">
-      <a href="https://leetcode.com/u/fCC352iNqb/">
-        <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="32" alt="LeetCode"/>
-        <br/><sub><strong>LeetCode</strong></sub>
+    <td align="center" width="25%">
+      <a href="mailto:dakshsharma5280@gmail.com">
+        <img src="https://cdn.simpleicons.org/gmail/EA4335" height="28" alt="Email"/>
+        <br/><strong>Email</strong>
+        <br/><sub><code>dakshsharma5280@gmail.com</code></sub>
       </a>
     </td>
-    <td align="center" width="18%">
-      <img src="https://cdn.simpleicons.org/hackerrank/00EA64" height="32" alt="HackerRank"/>
-      <br/><sub><strong>HackerRank</strong> (Pending)</sub>
-    </td>
-    <td align="center" width="18%">
+    <td align="center" width="25%">
       <a href="https://dakshu-portfolio.vercel.app">
-        <img src="https://cdn.simpleicons.org/vercel/F5F5F5" height="32" alt="Personal Portfolio"/>
-        <br/><sub><strong>Portfolio</strong></sub>
+        <img src="https://cdn.simpleicons.org/vercel/F5F5F5" height="28" alt="Portfolio"/>
+        <br/><strong>Portfolio</strong>
+        <br/><sub><code>dakshu-portfolio</code></sub>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://leetcode.com/u/fCC352iNqb/">
+        <img src="https://cdn.simpleicons.org/leetcode/FFA116" height="28" alt="LeetCode"/>
+        <br/><strong>LeetCode</strong>
+        <br/><sub><code>@fCC352iNqb</code></sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.geeksforgeeks.org/user/dakshupy/">
+        <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" height="28" alt="GeeksforGeeks"/>
+        <br/><strong>GeeksforGeeks</strong>
+        <br/><sub><code>@dakshupy</code></sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://x.com/DakshSharma52">
+        <img src="https://cdn.simpleicons.org/x/F5F5F5" height="28" alt="X"/>
+        <br/><strong>X (Twitter)</strong>
+        <br/><sub><code>@DakshSharma52</code></sub>
+      </a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.instagram.com/dakshu.py">
+        <img src="https://cdn.simpleicons.org/instagram/E4405F" height="28" alt="Instagram"/>
+        <br/><strong>Instagram</strong>
+        <br/><sub><code>@dakshu.py</code></sub>
       </a>
     </td>
   </tr>
 </table>
-
-<p>
-  <a href="https://x.com/DakshSharma52"><img src="https://cdn.simpleicons.org/x/F5F5F5" height="20" alt="X"/></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/dakshu.py"><img src="https://cdn.simpleicons.org/instagram/E4405F" height="20" alt="Instagram"/></a>
-</p>
 
 <br/>
 
