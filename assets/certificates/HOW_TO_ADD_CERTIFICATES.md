@@ -1,6 +1,8 @@
 # How to Add a New Certificate to the Gallery
 
-This folder powers the horizontally scrollable **Certifications & Achievements** 3D gallery in `README.md`.
+Your certificates power **both**:
+1. The **Interactive 3D Horizontal Gallery** ([`certificates.html`](../../certificates.html) on GitHub Pages)
+2. The **README Preview Cards** in [`README.md`](../../README.md) (automatically updated via GitHub Actions)
 
 ## Folder Layout
 
@@ -9,8 +11,7 @@ assets/certificates/
 ├── certificates.json            # Metadata list (edit this when adding a certificate)
 ├── HOW_TO_ADD_CERTIFICATES.md   # This guide
 ├── <your-certificate>.jpg/.png  # Your uploaded certificate images
-├── badges/                      # Optional square skill/arcade badge artwork
-└── cards/                       # Auto-generated 3D SVG cards rendered in README.md
+└── cards/                       # Auto-generated portrait 3D SVG preview cards
 ```
 
 ---
@@ -22,23 +23,24 @@ assets/certificates/
 Place your certificate image (`.jpg`, `.jpeg`, `.png`, or `.webp`) directly inside `assets/certificates/` using a descriptive kebab-case filename:
 
 ```text
-assets/certificates/aws-cloud-practitioner-2026.jpg
+assets/certificates/sih-2026-finals.jpg
 ```
 
 ### Step 2: Add Its Entry to `assets/certificates/certificates.json`
 
-Open `assets/certificates/certificates.json` and add one object at the top (or wherever you want it to appear in the horizontal scroll order):
+Open `assets/certificates/certificates.json` and append or prepend one JSON object:
 
 ```json
 {
-  "id": "aws-cloud-practitioner-2026",
-  "image": "aws-cloud-practitioner-2026.jpg",
-  "title": "AWS Certified Cloud Practitioner",
-  "organization": "Amazon Web Services",
-  "category": "CERTIFICATION",
-  "date": "2026",
-  "mode": "certificate",
-  "url": "https://www.credly.com/badges/your-verification-id"
+  "id": "sih-2026-finals",
+  "image": "sih-2026-finals.jpg",
+  "title": "Smart India Hackathon 2026 — Grand Finale",
+  "organization": "Ministry of Education Innovation Cell",
+  "event": "Smart India Hackathon 2026",
+  "category": "HACKATHON",
+  "year": "2026",
+  "date": "Dec 2026",
+  "url": "https://verification-url-if-available"
 }
 ```
 
@@ -47,26 +49,19 @@ Open `assets/certificates/certificates.json` and add one object at the top (or w
 | Field | Required | Description |
 | --- | --- | --- |
 | `id` | Yes | Unique slug (letters, numbers, hyphens) used for `cards/<id>.svg` |
-| `image` | Yes | Filename relative to `assets/certificates/` (e.g. `my-cert.jpg`) |
-| `title` | Yes | Certificate title displayed on the 3D card |
-| `organization` | Yes | Event, college, or issuing organization |
-| `category` | Yes | Short pill label such as `HACKATHON`, `ACHIEVEMENT`, `WORKSHOP`, `PARTICIPATION`, `CERTIFICATION`, or `SKILL BADGE` |
-| `date` | Optional | Completion date or year (leave `""` if unknown) |
-| `mode` | Optional | Use `"certificate"` for landscape certificates (default) or `"badge"` for square digital badges |
-| `url` | Optional | Official verification link; leave `""` to open the full uploaded image on click |
+| `image` | Yes | Image filename inside `assets/certificates/` (e.g. `my-cert.jpg`) |
+| `title` | Yes | Certificate title shown on the card |
+| `organization` | Yes | Issuing college or organization |
+| `event` | Optional | Event or program name (shown below or with organization) |
+| `category` | Yes | Short pill label (`HACKATHON`, `ACHIEVEMENT`, `WORKSHOP`, `TECH TALK`, `PARTICIPATION`, `CLOUD`) |
+| `year` | Optional | Completion year (e.g. `"2026"`) |
+| `date` | Optional | Specific date or month (`"11–12 Sep 2026"`); falls back to `year` |
+| `url` | Optional | Verification URL if available; leave `""` to open the full uploaded image directly |
 
 ---
 
-### Step 3: Automatic Card & README Generation
+### Step 3: Commit & Push to `main`
 
-Once you commit and push `assets/certificates/` changes to `main`:
-
-1. The GitHub Action workflow [`.github/workflows/update-certificates.yml`](../../.github/workflows/update-certificates.yml) runs automatically.
-2. [`.github/scripts/generate_certificates.py`](../../.github/scripts/generate_certificates.py) reads `assets/certificates/certificates.json`, builds each 3D glassmorphism SVG card inside `assets/certificates/cards/`, and updates **only** the `<!-- CERTIFICATES:START --> ... <!-- CERTIFICATES:END -->` block in `README.md`.
-3. Every other section in `README.md` (including `## Featured Projects`) stays untouched.
-
-To run it locally before pushing (requires Python 3.10+ and optional `pillow`):
-
-```bash
-python .github/scripts/generate_certificates.py
-```
+Once pushed to `main`:
+- Your live GitHub Pages gallery (`certificates.html`) loads the new entry immediately from `certificates.json` — **no HTML/CSS edits needed**.
+- GitHub Actions workflow [`.github/workflows/update-certificates.yml`](../../.github/workflows/update-certificates.yml) automatically builds the matching `assets/certificates/cards/<id>.svg` preview card and updates `README.md` (`<!-- CERTIFICATES:START --> ... <!-- CERTIFICATES:END -->`).

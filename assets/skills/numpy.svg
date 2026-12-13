@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164" height="164" viewBox="0 0 164 164" role="img" aria-label="NumPy Skill Card">
+  <defs>
+    <radialGradient id="aura" cx="50%" cy="48%" r="52%">
+      <stop offset="55%" stop-color="#FF5722" stop-opacity="0.22"/>
+      <stop offset="82%" stop-color="#FF5722" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0D0D0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19191F"/>
+      <stop offset="55%" stop-color="#131317"/>
+      <stop offset="100%" stop-color="#0E0E12"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A3D" stop-opacity="0.92"/>
+      <stop offset="50%" stop-color="#FF5722" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#FF5722" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.07"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cClip">
+      <rect x="11" y="11" width="142" height="142" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer Red-Orange Aura Glow -->
+  <rect width="164" height="164" rx="18" fill="#0D0D0F"/>
+  <rect width="164" height="164" rx="18" fill="url(#aura)"/>
+  <rect x="12" y="14" width="140" height="140" rx="14" fill="#000000" opacity="0.55"/>
+
+  <!-- Card Body -->
+  <rect x="11" y="11" width="142" height="142" rx="14" fill="url(#cardBg)" stroke="url(#rim)" stroke-width="1.35"/>
+  <g clip-path="url(#cClip)">
+    <polygon points="11,11 118,11 55,153 11,153" fill="url(#sheen)"/>
+    <line x1="22" y1="12.2" x2="142" y2="12.2" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="0.75"/>
+  </g>
+
+  <!-- Centered Icon -->
+  <svg x="54" y="30" width="56" height="56" viewBox="0 0 128 128" preserveAspectRatio="xMidYMid meet">
+    <path fill="#4DABCF" d="m55.012 26.006-21.38-10.789L10.154 26.93l21.969 11.027Zm9.808 4.951L87.241 42.28 63.982 53.955l-22-11.043Zm29.948-15.581 23.037 11.552L97.2 37.272 74.735 25.938ZM84.853 10.4 64.113 0 43.598 10.24 64.97 21.014ZM68.64 99.702V128l25.122-12.537-.023-28.31ZM93.727 77.27l-.028-28.012-25.06 12.458V89.74Zm30.158-5.246v28.41l-21.43 10.69-.017-28.279zm0-9.935V34.25l-21.47 10.673.016 28.068z"/><path fill="#4c75cf" d="m59.77 61.716-16.918-8.512V89.97s-20.7-44.033-22.612-47.99c-.246-.513-1.263-1.07-1.522-1.209-3.731-1.947-14.603-7.45-14.603-7.45v64.977l15.04 8.063V72.382s20.478 39.346 20.689 39.78c.214.429 2.257 4.57 4.459 6.028 2.92 1.939 15.458 9.477 15.458 9.477z" />
+  </svg>
+
+  <!-- Centered Label -->
+  <text x="82" y="118" text-anchor="middle" fill="#F5F5F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" font-weight="600">NumPy</text>
+
+  <!-- Subtle Bottom Accent -->
+  <rect x="64" y="135" width="36" height="2.4" rx="1.2" fill="url(#rim)" opacity="0.85"/>
+</svg>

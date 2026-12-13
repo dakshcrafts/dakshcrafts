@@ -174,113 +174,40 @@ Alongside software development, I am actively learning **Artificial Intelligence
 
 <h3 align="center">Programming Languages</h3>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="32" height="32" alt="C" title="C Programming"/>
-      <br/><sub><strong>C</strong></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="32" height="32" alt="Python" title="Python"/>
-      <br/><sub><strong>Python</strong></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="32" height="32" alt="HTML5" title="HTML5"/>
-      <br/><sub><strong>HTML5</strong></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="32" height="32" alt="CSS3" title="CSS3"/>
-      <br/><sub><strong>CSS3</strong></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="assets/skills/c.svg" width="160" alt="C" title="C Programming"/>&nbsp;&nbsp;
+  <img src="assets/skills/python.svg" width="160" alt="Python" title="Python"/>&nbsp;&nbsp;
+  <img src="assets/skills/html5.svg" width="160" alt="HTML5" title="HTML5"/>&nbsp;&nbsp;
+  <img src="assets/skills/css3.svg" width="160" alt="CSS3" title="CSS3"/>
+</p>
 
 <h3 align="center">Data Science</h3>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="32" height="32" alt="NumPy" title="NumPy"/>
-      <br/><sub><strong>NumPy</strong></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="32" height="32" alt="Pandas" title="Pandas"/>
-      <br/><sub><strong>Pandas</strong></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="32" height="32" alt="Matplotlib" title="Matplotlib"/>
-      <br/><sub><strong>Matplotlib</strong></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="assets/skills/numpy.svg" width="160" alt="NumPy" title="NumPy"/>&nbsp;&nbsp;
+  <img src="assets/skills/pandas.svg" width="160" alt="Pandas" title="Pandas"/>&nbsp;&nbsp;
+  <img src="assets/skills/matplotlib.svg" width="160" alt="Matplotlib" title="Matplotlib"/>
+</p>
 
 <h3 align="center">Libraries and Frameworks</h3>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="assets/icons/tkinter.svg" width="32" height="32" alt="Tkinter" title="Tkinter (Python GUI)"/>
-      <br/><sub><strong>Tkinter</strong></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="32" height="32" alt="MySQL" title="MySQL"/>
-      <br/><sub><strong>MySQL</strong></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="32" height="32" alt="SQLite" title="SQLite"/>
-      <br/><sub><strong>SQLite</strong></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="assets/skills/tkinter.svg" width="160" alt="Tkinter" title="Tkinter (Python GUI)"/>&nbsp;&nbsp;
+  <img src="assets/skills/mysql.svg" width="160" alt="MySQL" title="MySQL"/>&nbsp;&nbsp;
+  <img src="assets/skills/sqlite.svg" width="160" alt="SQLite" title="SQLite"/>
+</p>
 
 <h3 align="center">Development Tools</h3>
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="32" height="32" alt="Git" title="Git"/>
-      <br/><sub><strong>Git</strong></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://cdn.simpleicons.org/github/F5F5F5" width="32" height="32" alt="GitHub" title="GitHub"/>
-      <br/><sub><strong>GitHub</strong></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="32" height="32" alt="Visual Studio Code" title="Visual Studio Code"/>
-      <br/><sub><strong>VS Code</strong></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="32" height="32" alt="Jupyter Notebook" title="Jupyter Notebook"/>
-      <br/><sub><strong>Jupyter Notebook</strong></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="32" height="32" alt="Google Cloud" title="Google Cloud"/>
-      <br/><sub><strong>Google Cloud</strong></sub>
-    </td>
-    <td align="center" width="34%">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" width="32" height="32" alt="Arduino" title="Arduino"/>
-      <br/><sub><strong>Arduino</strong></sub>
-    </td>
-  </tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="assets/skills/git.svg" width="160" alt="Git" title="Git"/>&nbsp;&nbsp;
+  <img src="assets/skills/github.svg" width="160" alt="GitHub" title="GitHub"/>&nbsp;&nbsp;
+  <img src="assets/skills/vscode.svg" width="160" alt="VS Code" title="Visual Studio Code"/>
+  <br/>
+  <img src="assets/skills/jupyter-notebook.svg" width="160" alt="Jupyter Notebook" title="Jupyter Notebook"/>&nbsp;&nbsp;
+  <img src="assets/skills/google-cloud.svg" width="160" alt="Google Cloud" title="Google Cloud"/>&nbsp;&nbsp;
+  <img src="assets/skills/arduino.svg" width="160" alt="Arduino" title="Arduino"/>
+</p>
 
 <div align="center">
   <img src="assets/section-divider.svg" alt="" width="100%"/>
@@ -338,47 +265,27 @@ Alongside software development, I am actively learning **Artificial Intelligence
 ## Certifications & Achievements
 
 <!-- CERTIFICATES:START -->
-<sub>Horizontal gallery of <strong>6</strong> uploaded certificates — scroll left to right and click any card to view the full certificate.</sub>
-
-<br/>
-
-<table>
-  <tr>
-    <td align="center" width="322">
-      <a href="assets/certificates/sih-2026-internal-round.jpg">
-        <img src="assets/certificates/cards/sih-2026-internal-round.svg" width="310" alt="Smart India Hackathon 2026 — Internal Round — R.D. Engineering College · Team Innovation&#x27;sLife — 11–12 Sep 2026"/>
-      </a>
-    </td>
-    <td align="center" width="322">
-      <a href="assets/certificates/archithon-syntaxis-2026.jpg">
-        <img src="assets/certificates/cards/archithon-syntaxis-2026.svg" width="310" alt="ARCHITHON — Syntaxis 2026 — R.D. Engineering College · Hackathon — 2026"/>
-      </a>
-    </td>
-    <td align="center" width="322">
-      <a href="assets/certificates/syntaxis-2026-coding-contest.jpg">
-        <img src="assets/certificates/cards/syntaxis-2026-coding-contest.svg" width="310" alt="Coding Contest — Certificate of Achievement — Syntaxis 2026 · R.D. Engineering College — 29 Oct 2026"/>
-      </a>
-    </td>
-    <td align="center" width="322">
-      <a href="assets/certificates/syntaxis-2026-ai-trends-workshop.jpg">
-        <img src="assets/certificates/cards/syntaxis-2026-ai-trends-workshop.svg" width="310" alt="Career Guidance on Trends with AI — Syntaxis 2026 · R.D. Engineering College — 2026"/>
-      </a>
-    </td>
-    <td align="center" width="322">
-      <a href="assets/certificates/syntaxis-2026-rhesis-discourse.jpg">
-        <img src="assets/certificates/cards/syntaxis-2026-rhesis-discourse.svg" width="310" alt="RHESIS: Crack Top Product-Based Companies — Syntaxis 2026 · R.D. Engineering College — 2026"/>
-      </a>
-    </td>
-    <td align="center" width="322">
-      <a href="assets/certificates/syntaxis-2026-pantheon-games.jpg">
-        <img src="assets/certificates/cards/syntaxis-2026-pantheon-games.svg" width="310" alt="Pantheon Games — Team NOX eSports — Syntaxis 2026 · R.D. Engineering College — 2026"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-<sub>&#8592; Scroll horizontally to browse all 6 certificates &nbsp;&middot;&nbsp; <a href="assets/certificates/HOW_TO_ADD_CERTIFICATES.md"><strong>Add / Manage Certificates</strong></a></sub>
+
+<p><sub>Previewing <strong>6</strong> uploaded certificates with full uncropped documents — open the interactive gallery for smooth horizontal 3D browsing, navigation controls, and full-screen zoom.</sub></p>
+
+<p>
+  <a href="https://dakshcrafts.github.io/dakshcrafts/certificates.html">
+    <img src="https://img.shields.io/badge/View_All_Certificates-Interactive_3D_Gallery-0D0D0F?style=for-the-badge&logo=googlechrome&logoColor=FF8A3D&labelColor=171719&color=FF5722" alt="View All Certificates — Interactive 3D Gallery"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="assets/certificates/sih-2026-internal-round.jpg"><img src="assets/certificates/cards/sih-2026-internal-round.svg" width="268" alt="Smart India Hackathon 2026 — Internal Round — R.D. Engineering College · MoE Innovation Cell — 11–12 Sep 2026"/></a>&nbsp;&nbsp;
+  <a href="assets/certificates/archithon-syntaxis-2026.jpg"><img src="assets/certificates/cards/archithon-syntaxis-2026.svg" width="268" alt="ARCHITHON — Certificate of Participation — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
+  <a href="assets/certificates/syntaxis-2026-coding-contest.jpg"><img src="assets/certificates/cards/syntaxis-2026-coding-contest.svg" width="268" alt="Coding Contest — Certificate of Achievement — R.D. Engineering College — 29 Oct 2026"/></a><br/>
+  <a href="assets/certificates/syntaxis-2026-ai-trends-workshop.jpg"><img src="assets/certificates/cards/syntaxis-2026-ai-trends-workshop.svg" width="268" alt="Career Guidance on Trends with AI — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
+  <a href="assets/certificates/syntaxis-2026-rhesis-discourse.jpg"><img src="assets/certificates/cards/syntaxis-2026-rhesis-discourse.svg" width="268" alt="RHESIS: Crack Top Product-Based Companies — R.D. Engineering College — 2026"/></a>&nbsp;&nbsp;
+  <a href="assets/certificates/syntaxis-2026-pantheon-games.jpg"><img src="assets/certificates/cards/syntaxis-2026-pantheon-games.svg" width="268" alt="Pantheon Games — Team NOX eSports — R.D. Engineering College — 2026"/></a>
+</p>
+
+<sub><a href="assets/certificates/HOW_TO_ADD_CERTIFICATES.md"><strong>Add / Manage Certificates</strong></a> &nbsp;&middot;&nbsp; <a href="https://dakshcrafts.github.io/dakshcrafts/certificates.html"><strong>Open Horizontal 3D Gallery &#8599;</strong></a></sub>
+
 </div>
 <!-- CERTIFICATES:END -->
 
